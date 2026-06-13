@@ -1,0 +1,114 @@
+Directory Structure
+
+$env:Path += ";$env:LOCALAPPDATA\Programs\Git\cmd"
+
+git remote -v
+git remote set-url origin https://github.com/sushilshukla/DjangoAPI.git (To switch in another repo)
+git remote -v
+git branch
+git push -u origin main
+-------------------------------------
+git rm -r .
+git rm -r --cached .
+------ Yadi deleted files commit nahi hue hai aur restore karna hai to --------------
+git restore --staged .
+git restore 
+--------------------
+multivendor-ecommerce/
+│
+├── backend/
+│   ├── apps/
+│   │   ├── accounts/
+│   │   ├── vendors/
+│   │   ├── products/
+│   │   ├── categories/
+│   │   ├── cart/
+│   │   ├── orders/
+│   │   ├── payments/
+│   │   ├── reviews/
+│   │   └── notifications/
+│   │
+│   ├── common/
+│   │   ├── permissions/
+│   │   ├── exceptions/
+│   │   ├── pagination/
+│   │   ├── mixins/
+│   │   └── utils/
+│   │
+│   ├── config/
+│   │   ├── settings/
+│   │   │   ├── base.py
+│   │   │   ├── development.py
+│   │   │   └── production.py
+│   │   ├── urls.py
+│   │   ├── wsgi.py
+│   │   └── asgi.py
+│   │
+│   ├── media/
+│   ├── static/
+│   ├── tests/
+│   ├── requirements/
+│   └── manage.py
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── api/
+│   │   ├── app/
+│   │   ├── components/
+│   │   ├── features/
+│   │   ├── hooks/
+│   │   ├── layouts/
+│   │   ├── pages/
+│   │   ├── routes/
+│   │   ├── utils/
+│   │   └── assets/
+│   │
+│   └── package.json
+│
+├── docker/
+│   ├── nginx/
+│   ├── postgres/
+│   └── redis/
+│
+├── .github/
+│   └── workflows/
+│       ├── backend.yml
+│       ├── frontend.yml
+│       └── deploy.yml
+│
+├── docs/
+├── .env.example
+├── docker-compose.dev.yml
+├── docker-compose.prod.yml
+└── README.md
+
+React + TypeScript
+Redux Toolkit
+TanStack Query
+
+Django
+DRF
+PostgreSQL
+Redis
+Celery
+
+Docker
+GitHub Actions
+
+1)  Backed Start
+
+    python -m venv venv
+
+    pip install django djangorestframework
+    django-admin startproject config .
+
+Root directory me front end create karna hai
+npm create vite@latest frontend -- --template react(frontend folder react ke liye bana dega)
+   
+cd frontend
+npm install
+npm run dev
+
+
+      
